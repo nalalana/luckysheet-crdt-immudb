@@ -22,11 +22,11 @@ const SERVER_PORT = 9000;
  *   npm install --save oracledb # Oracle Database
  */
 const SQL_CONFIG = {
-	port: 3306, // 端口号 3306 3309
+	port: 5432, // 端口号 3306 3309
 	host: '127.0.0.1', // localhost or 127.0.0.1
 	database: 'luckysheet_crdt',
-	user: 'root',
-	password: 'root',
+	user: 'postgres',
+	password: '123456',
 	logger: true, // 开启日志
 	enable: true // 是否启用数据库服务
 };

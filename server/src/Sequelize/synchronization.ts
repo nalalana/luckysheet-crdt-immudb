@@ -17,11 +17,11 @@ import { CalcChainModel } from "./Models/CalcChain";
 
 (async () => {
 	const { port, host, database, user, password } = SQL_CONFIG;
-	const sequelize = new Sequelize(database, user, password, {
-		port,
-		host,
-		dialect: "mysql",
-	});
+    const sequelize = new Sequelize(database, user, password, {
+        port,
+        host,
+        dialect: "postgres",
+    });
 
 	try {
 		await sequelize.authenticate();

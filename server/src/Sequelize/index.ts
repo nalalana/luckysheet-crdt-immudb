@@ -35,13 +35,13 @@ class DataBase {
 		if (!enable) return logger.warn("🚫 数据库服务已禁用！");
 
 		// 创建连接
-		this._sequelize = new Sequelize(database, user, password, {
-			port,
-			host,
-			dialect: "mysql",
-			logging: SQL_CONFIG.logger ? (sql: string) => logger.debug(sql) : false,
-			logQueryParameters: true,
-		});
+        this._sequelize = new Sequelize(database, user, password, {
+            port,
+            host,
+            dialect: "postgres",
+            logging: SQL_CONFIG.logger ? (sql: string) => logger.debug(sql) : false,
+            logQueryParameters: true,
+        });
 
 		// 测试连接
 		try {
